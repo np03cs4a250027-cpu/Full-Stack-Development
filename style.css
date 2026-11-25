@@ -135,8 +135,10 @@ body {
 }
 
 .card {
+    position: relative;
     background-color: antiquewhite;
     border: 0.0625rem solid tan;
+    overflow: hidden;
 }
 
 .card img {
@@ -146,18 +148,20 @@ body {
     object-fit: cover;
 }
 
+.card-body {
+    padding: 0.9375rem;
+    background-color: antiquewhite;
+}
+
 .feature {
     grid-column: span 1;
     background-color: beige;
 }
-
 .feature img {
     height: 10.625rem;
 }
 
-.card-body {
-    padding: 0.9375rem;
-}
+
 
 
 .meta {
