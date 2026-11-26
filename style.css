@@ -136,7 +136,7 @@ body {
 
 .card {
     position: relative;
-    background-color: antiquewhite;
+    background-color: beige;
     border: 0.0625rem solid tan;
     overflow: hidden;
 }
@@ -150,7 +150,7 @@ body {
 
 .card-body {
     padding: 0.9375rem;
-    background-color: antiquewhite;
+    background-color: beige;
 }
 
 .feature {
@@ -205,7 +205,7 @@ body {
     align-items: center;
     gap: 1.25rem;
     padding: 0.9375rem;
-    background-color: antiquewhite;
+    background-color: beige;
     border-left: 0.1875rem solid sienna;
 }
 
@@ -230,7 +230,6 @@ body {
 }
 
 .media-card {
-    background-color: antiquewhite;
     border: 0.0625rem solid tan;
     padding: 1.125rem;
     min-width: 0;
